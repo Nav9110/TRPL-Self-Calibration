@@ -11,3 +11,10 @@ It uses the self-calibration method of Parola et al. and retains the full inject
 4. Check the sample and excitation settings below. Run `python TRPL_Parola_auto.py`.
 5. Inspect the plots. If they open in separate windows, close each window to continue. The script writes the CSV files after the last plot.
 
+## How to cite
+
+This code:
+M. N. Mouhamadsiradjoudine, et al., "Coupling Spectroscopic Ellipsometry and Time-Resolved Photoluminescence to Monitor In Situ Growth and Semiconductor Functionality in Atomic Layer Deposition", (2027) manuscript in preparation
+
+Original method:
+S. Parola, et al., "Time-resolved photoluminescence for self-calibrated injection-dependent minority carrier lifetime measurements in silicon," Journal of Physics D: Applied Physics 48, no. 3 (2015): 035102. https://doi.org/10.1088/0022-3727/48/3/035102
